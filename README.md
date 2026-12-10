@@ -1,9 +1,11 @@
 # プログラミング向けフォント Firple
 
+![Firple サンプル](https://github.com/negset/Firple/raw/sample-images/sample-top.webp)
+
+**日本語** | [English](README.en.md)
+
 [Fira Code](https://github.com/tonsky/FiraCode) と [IBM Plex Sans JP](https://github.com/IBM/plex) を
 合成したプログラミング向け日本語フォントです。
-
-![Firple サンプル](https://github.com/negset/Firple/raw/sample-images/sample-top.webp)
 
 ## ダウンロード
 
@@ -84,7 +86,8 @@ OpenType features による字形の変更に対応しています。
 
 ### Firple
 
-Fira Code の英字をそのまま利用できます。日本語文字に字間のゆとりが生まれます。
+Fira Code の英字をそのまま利用できます。  
+日本語文字に字間のゆとりが生まれます。
 
 |フォント名         |説明                                     |
 |:------------------|:----------------------------------------|
@@ -95,7 +98,8 @@ Fira Code の英字をそのまま利用できます。日本語文字に字間�
 
 ### Firple Slim
 
-Fira Code の字幅を縮小しています。1 行に多くの文字を表示でき、日本語文字が自然な字間になります。
+Fira Code の字幅を縮小しています。  
+1 行に多くの文字を表示でき、日本語文字が自然な字間になります。
 
 |フォント名             |説明                           |
 |:----------------------|:------------------------------|
