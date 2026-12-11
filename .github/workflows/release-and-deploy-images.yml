@@ -74,6 +74,7 @@ jobs:
       - name: Create images
         run: |
           cd create-images
+          npm install
           node index.js
 
       - name: Commit and push
