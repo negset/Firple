@@ -1,0 +1,17 @@
+{
+  "name": "create-images",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "create": "node index.js"
+  },
+  "keywords": [],
+  "author": "negset",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^26.1.0",
+    "sharp": "^0.35.6"
+  }
+}

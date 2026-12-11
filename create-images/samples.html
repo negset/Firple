@@ -1,0 +1,152 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <style>
+    .sample {
+      background: #1b1b1b;
+      width: 1024px;
+      height: 216px;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      justify-content: center;
+      row-gap: 12px;
+      margin: 1rem;
+      padding-inline: 64px;
+      border-radius: 24px;
+      border: 2px #555 solid;
+    }
+    #top {
+      width: 1920px;
+      height: 1080px;
+      row-gap: 0px;
+      div {
+        color: white;
+        font-family: Firple;
+        font-size: 60px;
+        margin-block: 24px 80px;
+        span {
+          padding: 30px 48px 24px;
+          color: white;
+          background-color: #555;
+          &:first-child {
+            background: #485fc7;
+            font-weight: bold;
+          }
+        }
+      }
+    }
+    pre {
+      display: block;
+      color: #a9b7c6;
+      font-family: Firple;
+      font-size: 60px;
+      transform: translateY(5%);
+      margin: 0;
+      &.toggle {
+        &::before {
+          font-size: 24px;
+          font-weight: bold;
+          letter-spacing: 2px;
+          width: 120px;
+          display: inline-block;
+          vertical-align: 35%;
+        }
+        &.off::before {
+          content: "󰨙 OFF";
+          color: #e62937;
+        }
+        &.on::before {
+          content: "󰔡 ON";
+          color: #00e430;
+        }
+      }
+    }
+    #ligatures :first-child {
+      font-feature-settings:
+        "calt" 0,
+        "liga" 0;
+    }
+    #weight-types :last-child {
+      font-weight: bold;
+    }
+    #italic-glyphs :last-child {
+      font-style: italic;
+    }
+    #family-types :last-child {
+      font-family: Firple Slim;
+    }
+    #cv33 :last-child {
+      font-feature-settings: "cv33";
+    }
+    #ss11 :last-child {
+      font-feature-settings: "ss11";
+    }
+  </style>
+  <body>
+    <div class="sample" id="top">
+      <div>
+        <span>Firple</span><span>プログラミング向け日本語フォント</span>
+      </div>
+      <pre>0123456789 {}[]()&gt;@&lt; $*-+=/_\ %^&amp;|~? '&quot;!.,:;</pre>
+      <pre>&nbsp;</pre>
+      <pre>But the knight herself was beautiful enough to </pre>
+      <pre>make it into the chiming of a bell.</pre>
+      <pre>&nbsp;</pre>
+      <pre>| Sunday | Monday |    if (lang == .ja) {</pre>
+      <pre>|:-------|:-------|        println("ファープル");</pre>
+      <pre>| 日曜日 | 月曜日 |    }</pre>
+      <pre>&nbsp;</pre>
+      <pre>
+百&lt;=千&lt;=万&lt;=億    != -&gt;&gt; ++ := :: &amp;&amp; || &lt;=&gt; </pre>
+      <pre>㍼---&gt;㍻---&gt;㋿    &lt;!-- *** ### www ?? !== 0xFF /&gt;</pre>
+    </div>
+
+    <div class="sample" id="extensive-glyph-set">
+      <pre>0123 ABCD efgh {}[]()&gt;@&lt;</pre>
+      <pre>色は匂へど 散りぬるを</pre>
+    </div>
+
+    <div class="sample" id="adjusted-width">
+      <pre>| Jan. | Feb. | Mar. |</pre>
+      <pre>| 睦月 | 如月 | 弥生 |</pre>
+    </div>
+
+    <div class="sample" id="ligatures">
+      <pre class="toggle off">!= -&gt;&gt; ++ := :: &amp;&amp; ||</pre>
+      <pre class="toggle on">!= -&gt;&gt; ++ := :: &amp;&amp; ||</pre>
+    </div>
+
+    <div class="sample" id="weight-types">
+      <pre>Regular レギュラー 通常</pre>
+      <pre>Bold ボールド 太字</pre>
+    </div>
+
+    <div class="sample" id="italic-glyphs">
+      <pre>A beige fox ran quickly.</pre>
+      <pre>A beige fox ran quickly.</pre>
+    </div>
+
+    <div class="sample" id="family-types">
+      <pre>Firple &gt;&gt;&gt; 字幅が広い</pre>
+      <pre>Firple Slim &gt;&gt;&gt; 字幅が狭い</pre>
+    </div>
+
+    <div class="sample" id="nerd-fonts">
+      <pre>            </pre>
+      <pre>  󰨞 󰡨         </pre>
+    </div>
+
+    <div class="sample" id="cv33">
+      <pre class="toggle off">　　　&lt;-全角スペース</pre>
+      <pre class="toggle on">　　　&lt;-全角スペース</pre>
+    </div>
+
+    <div class="sample" id="ss11">
+      <pre class="toggle off">ぱぴぷぺぽ パピプペポ</pre>
+      <pre class="toggle on">ぱぴぷぺぽ パピプペポ</pre>
+    </div>
+  </body>
+</html>
