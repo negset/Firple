@@ -1,5 +1,5 @@
 FAMILY = "Firple"
-VERSION = "6.400"
+VERSION = "6.500"
 COPYRIGHT = "Copyright 2021 negset"
 
 SRC_DIR = "src"
