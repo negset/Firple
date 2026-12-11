@@ -9,10 +9,11 @@ import shutil
 import subprocess
 import sys
 from argparse import ArgumentParser, Namespace
+from collections.abc import Iterable
 from contextlib import AbstractContextManager, nullcontext
 from dataclasses import dataclass, field
 from fractions import Fraction
-from typing import Iterable, Self
+from typing import Self
 
 import fontforge
 import psMat
@@ -101,7 +102,7 @@ def generate(params: FontParams) -> None:
 def create_base_font(params: FontParams) -> str:
     frcd_path = SRC_FILES[params.weight][0]
     plex_path = SRC_FILES[params.weight][1]
-    out_path = f'{TMP_DIR}/{params.psname.replace(FAMILY, "Tmp")}.ttf'
+    out_path = f"{TMP_DIR}/{params.psname.replace(FAMILY, 'Tmp')}.ttf"
 
     # check if src font files exist
     required(params.fullname, [frcd_path, plex_path])
@@ -259,7 +260,7 @@ def copy_glyphs(
         if plex[slot].altuni:
             frcd[slot].altuni = plex[slot].altuni
 
-    print("")
+    print()
     return [frcd[slot].glyphname for slot in frcd.selection]
 
 
@@ -335,7 +336,7 @@ def copy_lookups(
                                 subtable_name,
                                 data[0] if len(data) == 1 else tuple(data),
                             )
-    print("")
+    print()
 
 
 def create_feature(
@@ -453,7 +454,7 @@ def apply_nerd_patch(path: str, params: FontParams) -> str:
         assert proc.stdout is not None
         for line in proc.stdout:
             columns = shutil.get_terminal_size().columns
-            text = f'\r| {line.rstrip("\n")}'.ljust(columns)[:columns]
+            text = f"\r| {line.rstrip('\n')}".ljust(columns)[:columns]
             sys.stdout.write(text)
             sys.stdout.flush()
             last_line = line
