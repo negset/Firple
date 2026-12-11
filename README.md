@@ -89,24 +89,24 @@ OpenType features による字形の変更に対応しています。
 Fira Code の英字をそのまま利用できます。  
 日本語文字に字間のゆとりが生まれます。
 
-|フォント名         |説明                                     |
-|:------------------|:----------------------------------------|
-|Firple Regular     |Fira Code Regular + IBM Plex Sans JP Text|
-|Firple Italic      |Firple Regular のイタリック体            |
-|Firple Bold        |Fira Code Bold + IBM Plex Sans JP Bold   |
-|Firple Bold Italic |Firple Bold のイタリック体               |
+| フォント名         | 説明                                      |
+| :----------------- | :---------------------------------------- |
+| Firple Regular     | Fira Code Regular + IBM Plex Sans JP Text |
+| Firple Italic      | Firple Regular のイタリック体             |
+| Firple Bold        | Fira Code Bold + IBM Plex Sans JP Bold    |
+| Firple Bold Italic | Firple Bold のイタリック体                |
 
 ### Firple Slim
 
 Fira Code の字幅を縮小しています。  
 1 行に多くの文字を表示でき、日本語文字が自然な字間になります。
 
-|フォント名             |説明                           |
-|:----------------------|:------------------------------|
-|Firple Slim Regular    |Firple Regular の字幅縮小版    |
-|Firple Slim Italic     |Firple Italic の字幅縮小版     |
-|Firple Slim Bold       |Firple Bold の字幅縮小版       |
-|Firple Slim Bold Italic|Firple Bold Italic の字幅縮小版|
+| フォント名              | 説明                            |
+| :---------------------- | :------------------------------ |
+| Firple Slim Regular     | Firple Regular の字幅縮小版     |
+| Firple Slim Italic      | Firple Italic の字幅縮小版      |
+| Firple Slim Bold        | Firple Bold の字幅縮小版        |
+| Firple Slim Bold Italic | Firple Bold Italic の字幅縮小版 |
 
 ## サンプル
 
@@ -121,31 +121,31 @@ Fira Code の字幅を縮小しています。
 - 動作確認済み環境
 
   ```
-  Ubuntu 24.04.3 LTS
-  Python 3.12.3
+  Ubuntu 26.04.1 LTS
+  Python 3.14.4
   fontforge 20230101
-  fonttools v4.46.0
+  fonttools v4.61.1
   ttfautohint 1.8.4
   ```
 
 - 必要パッケージ
 
   ```sh
-  $ apt install fontforge python3-fontforge fonttools ttfautohint
+  apt install fontforge python3-fontforge fonttools ttfautohint
   ```
 
 - ビルドコマンド
 
   ```sh
-  $ make setup
-  $ make all
+  make setup
+  make all
   ```
 
   または
 
   ```sh
-  $ python3 scripts/downloader.py --all
-  $ python3 scripts/firple.py --all
+  python3 scripts/downloader.py --all
+  python3 scripts/firple.py --all
   ```
 
   スクリプトのコマンドラインオプションは `--help` で確認できます。

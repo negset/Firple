@@ -121,31 +121,31 @@ You can preview how any text looks with Firple on the [official website](https:/
 - Tested Environment
 
   ```
-  Ubuntu 24.04.3 LTS
-  Python 3.12.3
+  Ubuntu 26.04.1 LTS
+  Python 3.14.4
   fontforge 20230101
-  fonttools v4.46.0
+  fonttools v4.61.1
   ttfautohint 1.8.4
   ```
 
 - Required Packages
 
   ```sh
-  $ apt install fontforge python3-fontforge fonttools ttfautohint
+  apt install fontforge python3-fontforge fonttools ttfautohint
   ```
 
 - Build Commands
 
   ```sh
-  $ make setup
-  $ make all
+  make setup
+  make all
   ```
 
   Alternatively, you can run the scripts directly:
 
   ```sh
-  $ python3 scripts/downloader.py --all
-  $ python3 scripts/firple.py --all
+  python3 scripts/downloader.py --all
+  python3 scripts/firple.py --all
   ```
 
   Run the scripts with the `--help` option to see the available command-line options.
