@@ -74,13 +74,13 @@ You can also enable these features by default, when generating the fonts, using 
 
   Makes full-width spaces visible to help prevent accidental insertion.
 
-  ![cv33 Sample](https://github.com/negset/Firple/raw/sample-images/sample-feature-cv33.webp)
+  ![cv33 Sample](https://github.com/negset/Firple/raw/sample-images/sample-cv33.webp)
 
 - Emphasized Semi-voiced Marks (`ss11`)
 
   Makes semi-voiced marks more prominent, making them easier to distinguish from voiced marks.
 
-  ![ss11 Sample](https://github.com/negset/Firple/raw/sample-images/sample-feature-ss11.webp)
+  ![ss11 Sample](https://github.com/negset/Firple/raw/sample-images/sample-ss11.webp)
 
 ## Font Families
 
